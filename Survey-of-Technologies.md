@@ -22,9 +22,9 @@
 
 4. **Other**
     1. Google Analytics
-         - *Why Google Analytics?*
+         - *Why Google Analytics?*  
          Ans: Primarily used to implement visitor counter required for NAAC reports.  
 
     2. Google translate
-        - *Why google translate?*
+        - *Why google translate?*  
         Ans: Used to provide the website in various Indian languages catering to a diverse audience.
