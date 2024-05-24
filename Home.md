@@ -1,5 +1,8 @@
 # Welcome to the Redesign of the Vaze College Website  
 
+## About the current website 
+
+The current website is developed using Wordpress.
 [The current website link](https://vazecollege.net/)  
 
 ## Index
