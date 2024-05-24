@@ -1,11 +1,9 @@
-# Synopsis
+# Methodology
 
-### Methodology
-
-### Architecture
+# Architecture
 It is a 2 tier client-server architecture. It follows a monolithic architecture
 
-### High-level System Design
+# High-level System Design
 
-### Background
+# Background
 Websites that acted as inspiration :- MIT pune, Harvard, MIT (california), Stanfo
