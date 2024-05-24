@@ -1,6 +1,4 @@
-# Survey of Technologies
-
-## Technologies used
+# Technologies used
 
 1. **Frontend**
    1. HTML  
