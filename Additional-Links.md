@@ -20,6 +20,8 @@
 14. https://tailwindflex.com/
 15. https://www.tailwindawesome.com/
 16. https://devdojo.com/tailwindcss/components
+17. https://www.jqueryscript.net/text/client-side-translator.html
+18. https://www.jqueryscript.net/text/jQuery-Plugin-To-Translate-Webpage-In-A-Given-Language-localizationTool.html
 
 
 # Reference Websites
