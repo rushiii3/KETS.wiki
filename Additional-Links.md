@@ -21,8 +21,8 @@
 15. https://www.tailwindawesome.com/
 16. https://devdojo.com/tailwindcss/components
 17. https://www.jqueryscript.net/text/client-side-translator.html
-18. https://www.jqueryscript.net/text/jQuery-Plugin-To-Translate-Webpage-In-A-Given-Language-localizationTool.html
-
+18. https://www.jqueryscript.net/text/jQuery-Plugin-To-Translate-Webpage-In-A-Given-Language-localizationTool.html  
+19. [encrypting query params in php using openssl - Youtube video](https://www.youtube.com/watch?v=jz8e7lBvE34)  
 
 # Reference Websites
 1. https://www.princeton.edu/
